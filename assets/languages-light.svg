@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="176" viewBox="0 0 380 176" role="img" aria-label="Most Used Languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="200" viewBox="0 0 380 200" role="img" aria-label="Most Used Languages">
   <style>
     .title { font: 600 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #0969da; }
     .label { font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #656d76; }
     .value { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #1f2328; }
     .foot { font: 400 10px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #656d76; }
   </style>
-  <rect x="0.5" y="0.5" width="379" height="175" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="379" height="199" rx="8" fill="#ffffff" stroke="#d0d7de"/>
   <text x="24" y="34" class="title">Most Used Languages</text>
   <clipPath id="bar"><rect x="24" y="52" width="332" height="8" rx="4"/></clipPath>
   <rect x="24" y="52" width="332" height="8" rx="4" fill="#eaeef2"/>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="52" width="316.68" height="8" fill="#3572A5"/>
-    <rect x="340.68" y="52" width="4.99" height="8" fill="#00B4AB"/>
-    <rect x="345.68" y="52" width="3.29" height="8" fill="#b07219"/>
-    <rect x="348.97" y="52" width="2.62" height="8" fill="#f1e05a"/>
-    <rect x="351.59" y="52" width="2.38" height="8" fill="#3178c6"/>
-    <rect x="353.96" y="52" width="2.04" height="8" fill="#00ADD8"/>
+    <rect x="24.00" y="52" width="102.12" height="8" fill="#00B4AB"/>
+    <rect x="126.12" y="52" width="67.32" height="8" fill="#b07219"/>
+    <rect x="193.44" y="52" width="50.39" height="8" fill="#3572A5"/>
+    <rect x="243.82" y="52" width="48.57" height="8" fill="#3178c6"/>
+    <rect x="292.39" y="52" width="41.69" height="8" fill="#00ADD8"/>
+    <rect x="334.08" y="52" width="21.92" height="8" fill="#178600"/>
   </g>
-  <circle cx="29" cy="82" r="5" fill="#3572A5"/>
-  <text x="40" y="86" class="value">Python <tspan class="label">95.4%</tspan></text>
-  <circle cx="199" cy="82" r="5" fill="#00B4AB"/>
-  <text x="210" y="86" class="value">Dart <tspan class="label">1.5%</tspan></text>
-  <circle cx="29" cy="106" r="5" fill="#b07219"/>
-  <text x="40" y="110" class="value">Java <tspan class="label">1.0%</tspan></text>
-  <circle cx="199" cy="106" r="5" fill="#f1e05a"/>
-  <text x="210" y="110" class="value">JavaScript <tspan class="label">0.8%</tspan></text>
-  <circle cx="29" cy="130" r="5" fill="#3178c6"/>
-  <text x="40" y="134" class="value">TypeScript <tspan class="label">0.7%</tspan></text>
-  <circle cx="199" cy="130" r="5" fill="#00ADD8"/>
-  <text x="210" y="134" class="value">Go <tspan class="label">0.6%</tspan></text>
-  <text x="24" y="158" class="foot">By code size across public repositories</text>
+  <circle cx="29" cy="88" r="5" fill="#00B4AB"/>
+  <text x="40" y="92" class="value">Dart <tspan class="label">30.8%</tspan></text>
+  <circle cx="199" cy="88" r="5" fill="#b07219"/>
+  <text x="210" y="92" class="value">Java <tspan class="label">20.3%</tspan></text>
+  <circle cx="29" cy="116" r="5" fill="#3572A5"/>
+  <text x="40" y="120" class="value">Python <tspan class="label">15.2%</tspan></text>
+  <circle cx="199" cy="116" r="5" fill="#3178c6"/>
+  <text x="210" y="120" class="value">TypeScript <tspan class="label">14.6%</tspan></text>
+  <circle cx="29" cy="144" r="5" fill="#00ADD8"/>
+  <text x="40" y="148" class="value">Go <tspan class="label">12.6%</tspan></text>
+  <circle cx="199" cy="144" r="5" fill="#178600"/>
+  <text x="210" y="148" class="value">C# <tspan class="label">6.6%</tspan></text>
+  <text x="24" y="184" class="foot">By code size across public repositories</text>
 </svg>
